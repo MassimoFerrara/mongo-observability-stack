@@ -1,0 +1,14 @@
+global:
+  scrape_interval: ${PROMETHEUS_SCRAPE_INTERVAL}
+
+scrape_configs:
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: [ 'prometheus:9090' ]
+
+  - job_name: 'mongodb_exporters'
+    static_configs:
+      - targets:
+          - 'mongo1-exporter:9216'
+          - 'mongo2-exporter:9216'
+          - 'mongo3-exporter:9216'

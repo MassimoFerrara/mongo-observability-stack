@@ -1,0 +1,25 @@
+{
+  "id": null,
+  "title": "MongoDB - Exporters Up",
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "panels": [
+    {
+      "type": "stat",
+      "title": "Targets up",
+      "id": 1,
+      "gridPos": {
+        "h": 6,
+        "w": 12,
+        "x": 0,
+        "y": 0
+      },
+      "targets": [
+        {
+          "expr": "sum(up{job=\"mongodb_exporters\"})"
+        }
+      ]
+    }
+  ]
+}
